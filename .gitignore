@@ -1,4 +1,3 @@
 __pycache__/
 *.png
 !preview.png
-!.github/*.png

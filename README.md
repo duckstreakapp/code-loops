@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/banner.png" alt="DuckStreak" width="100%">
+  <img src=".github/assets/header.svg" alt="DuckStreak: how software really works, from zero" width="100%">
 </p>
 
 <h2 align="center">🎞️ code-loops</h2>
@@ -48,7 +48,9 @@ python3 tree.py 15 frame.png   # the same frame as an image
 
 ---
 
-<p align="center">🔥 <b>Learn a little code every day and keep your streak.</b><br>
+<p align="center"><img src=".github/assets/streak.svg" alt="Keep your streak: 7 days" width="100%"></p>
+
+<p align="center">
 <a href="https://www.instagram.com/duckstreak/">Instagram</a> · <a href="https://www.tiktok.com/@duckstreakapp">TikTok</a> · <a href="https://www.youtube.com/@duckstreakapp">YouTube</a></p>
 
 <sub>Code: MIT. Rudy, our duck (including <code>rudy_points.npz</code>), is © DuckStreak, all rights reserved; use it only to run these demos.</sub>
