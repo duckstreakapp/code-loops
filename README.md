@@ -21,7 +21,7 @@
     <td>
       <h3><a href="ascii/christmas-tree">ASCII Christmas tree</a></h3>
       A tree that grows from the bottom up, gets its garland, baubles, lights, presents and star, and spins once every 20 seconds: about 10,000 dots lit by NumPy.<br><br>
-      <code>python3 tree.py 15 frame.png</code>
+      <code>python3 tree.py --gif tree.gif</code>
     </td>
   </tr>
 </table>
@@ -36,6 +36,7 @@ cd code-loops
 pip install -r requirements.txt
 
 cd ascii/christmas-tree
+python3 tree.py --gif tree.gif # the whole loop, as an animated GIF
 python3 tree.py 15             # the frame at 15 s, printed as ASCII
 python3 tree.py 15 frame.png   # the same frame as an image
 ```

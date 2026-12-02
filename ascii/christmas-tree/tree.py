@@ -2,6 +2,7 @@
 
   python3 tree.py 12.5         print frame t
   python3 tree.py 12.5 f.png   save it as dots
+  python3 tree.py --gif t.gif  the whole 20 s loop
   python3 tree.py --hud        counters, 30 fps
 """
 import json
@@ -400,6 +401,10 @@ def ascii_art(img, txt):
 
 
 def dots_png(img, txt, path, cell=9):
+    dots_image(img, txt, cell).save(path)
+
+
+def dots_image(img, txt, cell=9):
     from PIL import Image, ImageDraw
     im = Image.new("RGB", (COLS * cell, ROWS * cell),
                    (12, 18, 38))
@@ -415,11 +420,26 @@ def dots_png(img, txt, path, cell=9):
             if txt[r][c]:
                 d.text((c * cell, r * cell), txt[r][c],
                        fill=(255, 210, 90))
-    im.save(path)
+    return im
+
+
+def gif(path, fps=15, cell=5):
+    """The whole loop as an animated GIF."""
+    n = int(LOOP * fps)
+    ims = []
+    for f in range(n):
+        img, txt, _ = frame(f / fps)
+        ims.append(dots_image(img, txt, cell))
+        print(f"\rframe {f + 1}/{n}", end="", flush=True)
+    ims[0].save(path, save_all=True, append_images=ims[1:],
+                duration=round(1000 / fps), loop=0)
+    print(f"\nsaved {path}")
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["--hud"]:
+    if sys.argv[1:2] == ["--gif"]:
+        gif(sys.argv[2] if sys.argv[2:] else "tree.gif")
+    elif sys.argv[1:] == ["--hud"]:
         for f in range(int(LOOP * FPS)):
             print(json.dumps(frame(f / FPS)[2]))
     else:
