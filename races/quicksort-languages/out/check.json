@@ -1,0 +1,70 @@
+{
+ "rule": "the same quicksort on the same input must make the same swaps in every language",
+ "bars50": {
+  "c": {
+   "swaps": 169,
+   "compares": 248,
+   "hash": 616997647
+  },
+  "rust": {
+   "swaps": 169,
+   "compares": 248,
+   "hash": 616997647
+  },
+  "go": {
+   "swaps": 169,
+   "compares": 248,
+   "hash": 616997647
+  },
+  "java": {
+   "swaps": 169,
+   "compares": 248,
+   "hash": 616997647
+  },
+  "js": {
+   "swaps": 169,
+   "compares": 248,
+   "hash": 616997647
+  },
+  "python": {
+   "swaps": 169,
+   "compares": 248,
+   "hash": 616997647
+  },
+  "all_match": true,
+  "matches_trace": true
+ },
+ "n1000000": {
+  "c": {
+   "swaps": 12992799,
+   "compares": 24407667,
+   "hash": 571165390
+  },
+  "rust": {
+   "swaps": 12992799,
+   "compares": 24407667,
+   "hash": 571165390
+  },
+  "go": {
+   "swaps": 12992799,
+   "compares": 24407667,
+   "hash": 571165390
+  },
+  "java": {
+   "swaps": 12992799,
+   "compares": 24407667,
+   "hash": 571165390
+  },
+  "js": {
+   "swaps": 12992799,
+   "compares": 24407667,
+   "hash": 571165390
+  },
+  "python": {
+   "swaps": 12992799,
+   "compares": 24407667,
+   "hash": 571165390
+  },
+  "all_match": true
+ }
+}

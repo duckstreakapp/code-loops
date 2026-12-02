@@ -13,7 +13,7 @@
 
 ---
 
-## 🎄 The loops
+## 🎞️ The loops
 
 <table>
   <tr>
@@ -22,6 +22,14 @@
       <h3><a href="ascii/christmas-tree">ASCII Christmas tree</a></h3>
       A tree that grows from the bottom up, gets its garland, baubles, lights, presents and star, and spins once every 20 seconds: about 10,000 dots lit by NumPy.<br><br>
       <code>python3 tree.py --gif tree.gif</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="240"><a href="races/quicksort-languages"><img src="races/quicksort-languages/preview.gif" alt="Same quicksort in six languages" width="240"></a></td>
+    <td>
+      <h3><a href="races/quicksort-languages">Same quicksort, 6 languages</a></h3>
+      One quicksort in C, Rust, Go, Java, JavaScript and Python sorts the same million numbers, after a check that every language makes exactly the same swaps.<br><br>
+      <code>python3 run.py</code>
     </td>
   </tr>
 </table>
@@ -46,6 +54,7 @@ python3 tree.py 15 frame.png   # the same frame as an image
 | Folder | What lives there |
 |---|---|
 | `ascii/` | Pictures made of characters and dots |
+| `races/` | The same job in several languages or algorithms, timed on one clock |
 
 ---
 
